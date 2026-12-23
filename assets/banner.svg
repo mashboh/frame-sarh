@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="إطار صَرح — Frame Sarh">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1324"/>
+      <stop offset="55%" stop-color="#131B36"/>
+      <stop offset="100%" stop-color="#111026"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E11D48"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="aurora" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="280" rx="20" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="1197" height="277" rx="19" fill="none" stroke="#253347" stroke-width="2"/>
+  <rect x="0" y="274" width="1200" height="6" rx="3" fill="url(#accent)"/>
+
+  <!-- Decorative subtle grid lines -->
+  <g stroke="#1E293B" stroke-width="1" opacity="0.45">
+    <line x1="0" y1="70" x2="1200" y2="70"/>
+    <line x1="0" y1="140" x2="1200" y2="140"/>
+    <line x1="0" y1="210" x2="1200" y2="210"/>
+    <line x1="240" y1="0" x2="240" y2="280"/>
+    <line x1="480" y1="0" x2="480" y2="280"/>
+    <line x1="720" y1="0" x2="720" y2="280"/>
+    <line x1="960" y1="0" x2="960" y2="280"/>
+  </g>
+
+  <!-- Modern Live Wallpaper Display Emblem (Left) -->
+  <g transform="translate(88, 62)">
+    <rect x="0" y="0" width="156" height="156" rx="28" fill="#13203A" stroke="#E11D48" stroke-width="2"/>
+    <!-- Monitor Frame -->
+    <rect x="24" y="32" width="108" height="72" rx="10" fill="#0B1324" stroke="url(#aurora)" stroke-width="3"/>
+    <!-- Aurora Waves inside Display -->
+    <path d="M30 84 Q56 54 82 74 T126 60 L126 98 L30 98 Z" fill="url(#aurora)" opacity="0.85"/>
+    <circle cx="52" cy="52" r="7" fill="#FDE68A"/>
+    <circle cx="96" cy="46" r="2.5" fill="#F8FAFC" opacity="0.9"/>
+    <circle cx="112" cy="54" r="2" fill="#7DD3FC" opacity="0.85"/>
+    <!-- Monitor Stand -->
+    <rect x="64" y="108" width="28" height="10" rx="3" fill="#94A3B8"/>
+    <rect x="48" y="118" width="60" height="7" rx="3.5" fill="url(#accent)"/>
+  </g>
+
+  <!-- Title & Subtitle (Center-Right, zero overlap) -->
+  <text x="1110" y="112" text-anchor="end" font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="56" font-weight="700" fill="url(#accent)">إطار صَرح</text>
+  <text x="1110" y="156" text-anchor="end" font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="22" font-weight="500" fill="#F8FAFC">محرك خلفيات سطح مكتب حية ومتحركة لنظام Windows 11</text>
+  <text x="1110" y="192" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#94A3B8">frame-sarh — Native Windows 10/11 Live Wallpaper Engine Built 100% in Sarh</text>
+
+  <!-- Feature Pills -->
+  <g font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="14" font-weight="600">
+    <rect x="932" y="218" width="178" height="32" rx="16" fill="#1E293B" stroke="#E11D48" stroke-width="1"/>
+    <text x="1021" y="239" text-anchor="middle" fill="#FDA4AF">6 مشاهد حية • 1.47ms</text>
+
+    <rect x="742" y="218" width="176" height="32" rx="16" fill="#1E293B" stroke="#F59E0B" stroke-width="1"/>
+    <text x="830" y="239" text-anchor="middle" fill="#FDE68A">دعم Steam و .pkg</text>
+
+    <rect x="554" y="218" width="174" height="32" rx="16" fill="#1E293B" stroke="#38BDF8" stroke-width="1"/>
+    <text x="641" y="239" text-anchor="middle" fill="#7DD3FC">استكشاف 4K • WorkerW</text>
+
+    <rect x="372" y="218" width="168" height="32" rx="16" fill="#1E293B" stroke="#10B981" stroke-width="1"/>
+    <text x="456" y="239" text-anchor="middle" fill="#4ADE81">0% عند ملء الشاشة</text>
+  </g>
+</svg>
