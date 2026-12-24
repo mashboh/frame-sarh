@@ -56,21 +56,21 @@
   </tr>
 </table>
 
-<h1>إطار صَرح 1.2 — Frame Sarh 1.2</h1>
+<h1>إطار صَرح 1.2.2 — Frame Sarh 1.2.2</h1>
 
 <p dir="rtl">
-  <strong>محرك خلفيات سطح مكتب حية ومتحركة فائق الخفة لنظام Windows 10/11 مبني 100% بلغة «صَرح» — 6 مشاهد حية تفاعلية (`1.47 ms/frame` @ 1080p)، دعم كامل لـ `WorkerW` خلف أيقونات سطح المكتب، استكشاف وتنزيل خلفيات 4K بالخلفية دون تهنيق، دعم مكتبات Steam Workshop وأرشيفات `.pkg`، محلل طيف صوتي (`Now Playing`)، شريط الإشعارات بجانب الساعة، وقواعد الإيقاف الذكي (`0%` استهلاك عند ملء الشاشة) في ملف واحد بحجم `~492.5 KiB`!</strong>
+  <strong>محرك خلفيات سطح مكتب حية ومتحركة فائق الخفة لنظام Windows 10/11 مبني 100% بلغة «صَرح» — 6 مشاهد حية تفاعلية (`1.47 ms/frame` @ 1080p)، دعم كامل لـ `WorkerW` خلف أيقونات سطح المكتب، استكشاف وتنزيل خلفيات 4K بالخلفية دون تهنيق، دعم مكتبات Steam Workshop وأرشيفات `.pkg`، محلل طيف صوتي (`Now Playing`)، شريط الإشعارات بجانب الساعة، وقواعد الإيقاف الذكي (`0%` استهلاك عند ملء الشاشة) في ملف واحد بحجم `~497.5 KiB` (`509,440` بايت)!</strong>
 </p>
 
 <p dir="ltr">
-  <sub>An ultra-lightweight native Windows 10/11 live wallpaper engine built 100% in <strong>Sarh</strong> — 6 interactive real-time scenes (1.47 ms/frame @ 1080p), native <code>WorkerW</code> desktop integration behind icons, non-blocking background 4K wallpaper discovery (Wallhaven, NASA, Wikimedia, Steam Workshop), built-in <code>.pkg</code> extractor, Now Playing audio visualizer, System Tray controls, and zero-usage smart auto-pause in a single ~492.5 KiB executable.</sub>
+  <sub>An ultra-lightweight native Windows 10/11 live wallpaper engine built 100% in <strong>Sarh</strong> — 6 interactive real-time scenes (1.47 ms/frame @ 1080p), native <code>WorkerW</code> desktop integration behind icons, non-blocking background 4K wallpaper discovery (Wallhaven, NASA, Wikimedia, Steam Workshop), built-in <code>.pkg</code> extractor, Now Playing audio visualizer, System Tray controls, and zero-usage smart auto-pause in a single ~497.5 KiB (509,440 bytes) executable.</sub>
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/الإصدار-1.2.1-E11D48?style=for-the-badge" alt="Version 1.2.1" />
+  <img src="https://img.shields.io/badge/الإصدار-1.2.2-E11D48?style=for-the-badge" alt="Version 1.2.2" />
   <img src="https://img.shields.io/badge/اللغة-صَرح_100%25-D97706?style=for-the-badge" alt="100% Sarh" />
-  <img src="https://img.shields.io/badge/الحجم_التنفيذي-492_KiB-10B981?style=for-the-badge" alt="492 KiB Native Binary" />
-  <img src="https://img.shields.io/badge/النظام-Windows_11_x64-3B82F6?style=for-the-badge" alt="Windows 11 x64" />
+  <img src="https://img.shields.io/badge/الحجم_التنفيذي-497.5_KiB-10B981?style=for-the-badge" alt="497.5 KiB Native Binary" />
+  <img src="https://img.shields.io/badge/الاختبارات-18%2F18_%2B_6%2F6_PASS-3B82F6?style=for-the-badge" alt="Tests Passing" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/الترخيص-MIT-8B5CF6?style=for-the-badge" alt="MIT License" /></a>
 </p>
 
